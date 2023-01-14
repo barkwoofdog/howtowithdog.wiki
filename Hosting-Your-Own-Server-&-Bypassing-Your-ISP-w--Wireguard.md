@@ -1,4 +1,4 @@
-# Hosting Your Own Server & Bypassing Your ISP w/ Wireguard
+# Overview
 
 The goal of this guide is to circumvent any ISP silliness whether it be CGNAT or a Dynamic IPv4 address by creating a secure tunnel between a remote vps server, and a machine in your home.
 All you need are two machines running wireguard, a domain name (optional I suppose) and 5-8 bucks a month for the VPS, although you can find them cheaper elsewhere (like lowendstock) than the big providers like Linode, DO, and Vultr. 
