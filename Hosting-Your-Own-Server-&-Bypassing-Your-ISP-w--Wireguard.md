@@ -1,7 +1,7 @@
 # Overview
 
 The goal of this guide is to circumvent any ISP silliness whether it be CGNAT or a Dynamic IPv4 address by creating a secure tunnel between a remote vps server, and a machine in your home.
-All you need are two machines running wireguard, a domain name (optional I suppose) and 5-8 bucks a month for the VPS, although you can find them cheaper elsewhere (like lowendstock) than the big providers like Linode, DO, and Vultr. 
+All you need are two machines running wireguard, a domain name (optional I suppose) and 5-8 bucks a month for the VPS, although you can find them cheaper elsewhere (like [low end stock](https://lowendstock.com/)) than the big providers like Linode, DO, and Vultr. 
 
 I have found the most success with this on Digital Ocean. Vultr is another provider I have tried, and I'm not quite sure if it was something with my configuration, or how Vultr does their networking configuration. 
 
