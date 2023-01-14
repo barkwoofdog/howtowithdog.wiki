@@ -22,7 +22,7 @@ Below I included a simple topology, some helpful links, and in this repository I
 This guide assumes that you are using Ubuntu 20.04 (or newer) and iptables on both hosts. While it is not necessarily my Distro of choice, it's very popular and easy to work with. I will include some notes on a setup I tested with Fedora 36 in another section.
 
 # Setting up your VPS / Traffic Forwarder
-### Setting Up a User
+### [Setting Up a User](https://github.com/barkwoofdog/howtowithdog/wiki/Setting-up-your-VPS---Traffic-Forwarder)
 ### [Configuring SSH](https://github.com/barkwoofdog/howtowithdog/wiki/Configuring-SSH)
 
 
