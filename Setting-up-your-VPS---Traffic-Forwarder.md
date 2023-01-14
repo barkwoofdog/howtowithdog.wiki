@@ -23,4 +23,4 @@ After this you should be able to swap to the new user using
 `su yourusernamehere`  
 If you see `yourusernamehere@yourhost:~$` or something similar then you have followed these steps correctly. We will move on to configuring SSH, which will not be _entirely_ on your remote host.
 
-# Configuring SSH
+# [Proceed to: Configuring SSH](https://github.com/barkwoofdog/howtowithdog/wiki/Configuring-SSH)
