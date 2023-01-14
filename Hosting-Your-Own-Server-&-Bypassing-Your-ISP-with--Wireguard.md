@@ -17,4 +17,12 @@ Below I included a simple topology, some helpful links, and in this repository I
 # Simple Topology
 ![simple diagram](https://github.com/barkwoofdog/howtowithdog/blob/main/images/wireguard/diagram.png)
 
+## Assumptions
+
+This guide assumes that you are using Ubuntu 20.04 (or newer) and iptables on both hosts. While it is not necessarily my Distro of choice, it's very popular and easy to work with. I will include some notes on a setup I tested with Fedora 36 in another section.
+
 # Setting up your VPS / Traffic Forwarder
+
+# Configuring Wireguard
+
+##Redhat-Like Notes
