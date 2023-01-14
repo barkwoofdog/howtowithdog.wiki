@@ -5,7 +5,7 @@ Most of what is contained in here is mainly for homeserver stuff since I am real
 
 The short and sweet of projects on this wiki can be found below!
 
-## [Hosting Your Own Server & Bypassing Your ISP w/ Wireguard](https://github.com/barkwoofdog/howtowithdog/wiki/Hosting-Your-Own-Server-&-Bypassing-Your-ISP-w--Wireguard)
+## [Hosting Your Own Server & Bypassing Your ISP w/ Wireguard](https://github.com/barkwoofdog/howtowithdog/wiki/Hosting-Your-Own-Server-&-Bypassing-Your-ISP-with--Wireguard)
 
 The goal of this guide is to circumvent any ISP silliness whether it be CGNAT or a Dynamic IPv4 address by creating a secure tunnel between a remote vps server, and a machine in your home. No port forwarding required!
 All you need are two machines running wireguard, a domain name (optional I suppose) and 5-8 bucks a month for the VPS
