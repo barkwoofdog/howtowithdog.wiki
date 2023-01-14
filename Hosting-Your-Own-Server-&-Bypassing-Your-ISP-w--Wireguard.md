@@ -15,3 +15,6 @@ Overall, I find this to be simple to set up, and effective. I hope it helps thos
 Below I included a simple topology, some helpful links, and in this repository I have a script that creates a wireguard config, inputs your generated private key, and a few other things
 
 # Simple Topology
+![simple diagram](https://github.com/barkwoofdog/howtowithdog/blob/main/images/wireguard/diagram.png)
+
+# Setting up your VPS / Traffic Forwarder
