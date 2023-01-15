@@ -7,7 +7,7 @@ The reason we are generating SSH keys is because we want to authenticate to the 
 in the Windows Terminal (which by the way the actual Windows Terminal and WSL are great) we can generate our SSH keys to access our remote host. We want to generate our keys. Run the following. You can use really any encryption algorithm that you want to. Windows uses OpenSSH just like *nix hosts so feel free to check the manual for the following command
 `ssh-keygen -t rsa -b 4096`  
 You should be met with something like this  
-![ssh genkey](https://github.com/barkwoofdog/howtowithdog/blob/main/wireguardISPfiles/wgconfigurator.sh)
+![](https://github.com/barkwoofdog/howtowithdog/blob/main/images/wireguard/ssh-setup/9-key-genned-ONLOCAL.png)
 
 this key can be found in the .ssh directory inside your Windows user folder. while you can just copy and paste for adding the key, let's do it the fancy way.
 
