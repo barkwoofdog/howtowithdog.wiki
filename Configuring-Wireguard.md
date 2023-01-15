@@ -67,6 +67,16 @@ You can also use the `wg-quick` utility as root. It can be used like this to bri
 
 You can check the status of the tunnel by using `wg` If all is well, you should be able to see traffic being transferred both ways.
 
+### Quickie: Firewall Rules
+
+In order to further secure your forwarding host, I recommend that you set ufw to default deny for incoming traffic with  
+`ufw default deny incoming`
+
+Remember that with this you will need to allow traffic for the services you are hosting behind it. The most common being http and https
+
+`ufw allow 80/tcp comment 'accept http connections'`  
+`ufw allow 443/tcp comment 'accept https connections'`
+
 # [If You Want: A Few Extras](https://github.com/barkwoofdog/howtowithdog/wiki/Wireguard-Extras)
 
 
