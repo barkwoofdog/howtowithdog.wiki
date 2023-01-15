@@ -48,7 +48,9 @@ In order for the tunnel to connect, you will need to allow the Listen Port that 
 
 ## Wireguard on your Home Server
 
-Here, we can just run the configuration tool again say no to the forwarding server question. This will proceed with a Host setup, adding a few lines to the peer definition and not configuring a listening port. 
+Here, we can just run the configuration tool again. Say no to the forwarding server question. This will proceed with a Host setup, adding a few lines to the peer definition and not configuring a listening port. 
+
+`bash <(wget -qO- https://raw.githubusercontent.com/barkwoofdog/howtowithdog/main/wireguardISPfiles/wgconfigurator.sh)`
 
 **AGAIN. Take note of your public key**
 
