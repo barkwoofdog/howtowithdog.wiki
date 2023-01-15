@@ -24,10 +24,10 @@ This guide assumes that you are using Ubuntu 20.04 (or newer) and iptables on bo
 # Setting up your VPS / Traffic Forwarder
 ### [Setting Up a User](https://github.com/barkwoofdog/howtowithdog/wiki/Initial-Setup-on-Traffic-Forwarder)
 ### [Configuring SSH](https://github.com/barkwoofdog/howtowithdog/wiki/Configuring-SSH)
-### [Configuring Wireguard](https://github.com/barkwoofdog/howtowithdog/wiki/Configuring-Wireguard)
 ### [Extras](https://github.com/barkwoofdog/howtowithdog/wiki/Wireguard-Extras)
 
 
 # Configuring Wireguard
 
-##Redhat-Like Notes
+### [Configuring Wireguard](https://github.com/barkwoofdog/howtowithdog/wiki/Configuring-Wireguard)
+### [Extras](https://github.com/barkwoofdog/howtowithdog/wiki/Wireguard-Extras)
