@@ -77,6 +77,8 @@ Remember that with this you will need to allow traffic for the services you are 
 `ufw allow 80/tcp comment 'accept http connections'`  
 `ufw allow 443/tcp comment 'accept https connections'`
 
+be sure to run `ufw reload` to apply your changes
+
 # [If You Want: A Few Extras](https://github.com/barkwoofdog/howtowithdog/wiki/Wireguard-Extras)
 
 
