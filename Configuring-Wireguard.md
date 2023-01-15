@@ -4,7 +4,7 @@ Wireguard must be installed using
 `sudo apt install wireguard`  
 This should install Wireguard and the wg-quick utility.
 
-THE FOLLOWING STEP ONLY NEEDS TO BE RAN ON THE FORWARDING HOST
+THE FOLLOWING STEP ONLY NEEDS TO BE RAN ON THE FORWARDING HOST  
 Along with this, the system must be allowed to forward traffic. Configure this by using  
 `sudo nano /etc/sysctl.conf`
 
