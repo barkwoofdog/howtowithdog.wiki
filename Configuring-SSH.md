@@ -59,5 +59,5 @@ Before you disconnect your current session, open a new tab/window of the termina
 
 If this is working, then congratulations!
 
-# Proceed to: Configuring Wireguard
+# [Proceed to: Configuring Wireguard](https://github.com/barkwoofdog/howtowithdog/wiki/Configuring-Wireguard)
 
