@@ -33,6 +33,8 @@ Just for kicks, we will block traffic on these ports (block just drops the traff
 
 `ufw deny 9443/tcp comment 'deny portainer access'`
 
+As always, run a quick `ufw reload` to apply your changes.
+
 ### MotD message
 
 A simple little display of your tunnels status on MotD displaying.  
