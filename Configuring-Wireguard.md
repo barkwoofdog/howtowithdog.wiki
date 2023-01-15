@@ -67,7 +67,7 @@ You can also use the `wg-quick` utility as root. It can be used like this to bri
 
 You can check the status of the tunnel by using `wg` If all is well, you should be able to see traffic being transferred both ways.
 
-# Bonus Items
+# [Bonus Items](https://github.com/barkwoofdog/howtowithdog/wiki/Wireguard-Extras)
 
 
 
