@@ -20,7 +20,18 @@ Along with this are a few changes you need to make to firewalld. Firewalld plays
 `firewall-cmd --permanent --zone public --add-port=wgListenPort/udp`  
 `firewall-cmd --reload`
 
-## A Few Fun Wireguard Things
+## A Few Wireguard Things
+
+### Denying Access to Services
+
+If you use [the script](https://github.com/barkwoofdog/howtowithdog/blob/main/wireguardISPfiles/wgconfigurator.sh) then you are forwarding all ports EXCEPT for SSH. If you are running services like NGINX Proxy Manager, Portainer, Rancher, or some other Administrative Service, then you probably don't want them accessible to the whole world. It is best practice to have these services only accessible while you are connected to the VPN. In order to deny access, we need to make these changes. 
+
+On the firewall rule definition inside of the tunnel interface file (`/etc/wireguard/wg1.conf` if you used the script) wherever it says  
+`--dport 22` change it to `--dports 22,9443` and any other ports that you wish to deny access to from the Internet. Be sure to bring the tunnel down and back up with `wg-quick` to apply these changes.
+
+Just for kicks, we will block traffic on these ports (block just drops the traffic, a reject rule will alert the host connecting that they are in fact being rejected) on UFW. You can use this template for making these changes. I always like to comment my rules as well.
+
+`ufw deny 9443/tcp comment 'deny portainer access'`
 
 ### MotD message
 
