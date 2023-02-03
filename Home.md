@@ -11,3 +11,8 @@ The goal of this guide is to circumvent any ISP silliness whether it be CGNAT or
 All you need are two machines running wireguard, a domain name (optional I suppose) and 5-8 bucks a month for the VPS
 
 
+## Set up Fail2Ban for Easy Protection of Your Hosted Services
+
+If you host anything on the Internet then the chances are that your host is getting hammered by bots. Now, you could set up SSH key authentication. OR you could do that AND automatically block those nimrods from knocking on your door. In this Guide we will set up Fail2Ban for both SSH and Nextcloud.
+
+
