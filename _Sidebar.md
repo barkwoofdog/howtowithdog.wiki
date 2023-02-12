@@ -3,7 +3,7 @@
 [Wiki Homepage](https://github.com/barkwoofdog/howtowithdog/wiki)
 
 * [Hosting Your Own Server & Bypassing Your ISP w/ Wireguard](https://github.com/barkwoofdog/howtowithdog/wiki/Hosting-Your-Own-Server-&-Bypassing-Your-ISP-with--Wireguard)
-	* [Setting Up the User](https://github.com/barkwoofdog/howtowithdog/wiki/Initial-Setup-on-Traffic-Forwarder)
+	* [Setting Up the User (VPS)](https://github.com/barkwoofdog/howtowithdog/wiki/Initial-Setup-on-Traffic-Forwarder)
 	* [Configuring SSH](https://github.com/barkwoofdog/howtowithdog/wiki/Configuring-SSH)
 	* [Configuring Wireguard](https://github.com/barkwoofdog/howtowithdog/wiki/Configuring-Wireguard)
 	* [Wireguard Guide Extras](https://github.com/barkwoofdog/howtowithdog/wiki/Wireguard-Extras)
