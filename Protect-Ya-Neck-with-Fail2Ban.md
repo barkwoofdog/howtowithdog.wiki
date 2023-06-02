@@ -3,14 +3,14 @@ _____
 ## What Does It Do?
 Fail2Ban when configured to will search through log files for your services to find failed authorization attempts and automatically put system firewall rules in place to block that specific violator from any further attempts to access that service.
 
-Fail2Ban out of the box can be configured to protect services like `apache ssh` and even `Counter Strike 1.6` as it has filters that already exist for those services. Filter is just a fancy word for RegEx designed to locate failed auth attempts. You can find a list of these filters inside `/etc/fail2ban/filter.d/` after it is installed. We'll talk more about setting up these protections in a little bit. 
+Fail2Ban out of the box can be configured to protect services like `apache` `ssh` and even `Counter Strike 1.6` as it has filters that already exist for those services. Filter is just a fancy word for RegEx designed to locate failed auth attempts. You can find a list of these filters inside `/etc/fail2ban/filter.d/` after it is installed. We'll talk more about setting up these protections in a little bit. 
 
 ## Installation
 Fail2Ban is likely already packaged for your distribution, and therefore is pretty simple to install and get set up. As always, be sure to update your repos and upgrade your system before you install new software
 
 ```bash
 sudo apt update && sudo apt upgrade -y
-I```
+```
 OR
 ```bash
 sudo dnf upgrade
@@ -109,7 +109,7 @@ see if the service started and if it is healthy
 ```bash
 sudo systemctl status fail2ban
 ```
-
+![](https://github.com/barkwoofdog/howtowithdog/blob/main/images/servstat.png)
 
 ## A Few Commands
 While using `systemctl` can show you the status of Fail2Ban as a whole, it doesn't show us exactly what is going on in our Jail that we just configured. In the following section I'll show 
@@ -133,8 +133,9 @@ fail2ban-client status sshd
 ```
 
 Running the above command without `sshd` will show you how many jails you have running, as well as what the names of those jails are
-You will see something like this
-INSERT IMAGE HERE Moron
+You will see something like this (maybe not too much like it since this server has been running a while!)
+
+![jailstats](https://github.com/barkwoofdog/howtowithdog/blob/main/images/jailstat.png)
 
 restart the specified jail
 ```bash
