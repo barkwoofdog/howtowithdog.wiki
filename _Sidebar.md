@@ -7,3 +7,4 @@
 	* [Configuring SSH](https://github.com/barkwoofdog/howtowithdog/wiki/Configuring-SSH)
 	* [Configuring Wireguard](https://github.com/barkwoofdog/howtowithdog/wiki/Configuring-Wireguard)
 	* [Wireguard Guide Extras](https://github.com/barkwoofdog/howtowithdog/wiki/Wireguard-Extras)
+* [Protect Your Services with Fail2Ban](https://github.com/barkwoofdog/howtowithdog/wiki/Protect-Ya-Neck-with-Fail2Ban)
