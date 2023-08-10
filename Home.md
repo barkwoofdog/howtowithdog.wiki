@@ -1,9 +1,9 @@
 # Hello Friends, Welcome to How-To with Dog
 
-This repo is mainly for the wiki. Each project in here will more than likely have its own individual repository.
-Most of what is contained in here is mainly for homeserver stuff since I am really big on that.
+This repo is mainly for the wiki. Each project in here will more than likely have its own individual Directory Structure.
+Most of what is contained in here is mainly for homeserver stuff since it is my hobby and I enjoy learning more and making it better.
 
-The short and sweet of projects on this wiki can be found below!
+The short and sweet of projects on this wiki can be found below! Click the title to go to each projects section.
 
 ## [Hosting Your Own Server & Bypassing Your ISP w/ Wireguard](https://github.com/barkwoofdog/howtowithdog/wiki/Hosting-Your-Own-Server-&-Bypassing-Your-ISP-with--Wireguard)
 
