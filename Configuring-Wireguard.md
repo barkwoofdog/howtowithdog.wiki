@@ -25,6 +25,28 @@ You can either configure the Wireguard tunnel manually, or you can use the cool 
 
 `bash <(wget -qO- https://raw.githubusercontent.com/barkwoofdog/howtowithdog/main/wireguardISPfiles/wgconfigurator.sh)`
 
+However, if you don't feel like using that tool, here is a sample of what a configuration looks like. Make substitutes where needed for your individual config. 
+```bash
+[Interface]
+PrivateKey = ******
+ListenPort = 55369
+Address = 10.0.0.1/24
+DNS = 1.1.1.1
+
+PostUp = iptables -t nat -A PREROUTING -p tcp -i eth0 --match multiport '!' --dport 22 -j DNAT --to-destination HOMESERVER-WGIP; iptables -t nat -A POSTROUTING -o eth0 -j SNAT --to-source THISHOST-IP
+
+PostUp = iptables -t nat -A PREROUTING -p udp -i eth0 '!' --dport $userListen -j DNAT --to-destination HOMESERVER-WGIP;
+
+PostDown = iptables -t nat -D PREROUTING -p tcp -i eth0 --match multiport '!' --dport 22 -j DNAT --to-destination HOMESERVER-WGIP; iptables -t nat -D POSTROUTING -o eth0 -j SNAT --to-source THISHOST-IP
+
+PostDown = iptables -t nat -D PREROUTING -p udp -i eth0 '!' --dport $userListen -j DNAT --to-destination HOMESERVER-WGIP
+
+#on-prem server
+[Peer]
+PublicKey = ********
+AllowedIPs = 10.0.0.2/32
+```
+
 **NOTE DOWN THE PUBLIC KEY FROM THE OUTPUT!** (it can also be found in a file named `pubkey`)  
 You will need to enter that you are configuring the forwarder.  
 As for the Listening port, you can pretty much choose anything. The default is UDP 55017.  
