@@ -39,4 +39,4 @@ when you execute `ll` again, you should see a red highlight (or whatever your sp
 
 7. Enjoy full HTOP. Please be aware that you are now running this process AS ROOT and can kill any process from within the program. Please use responsibly on your system.  
 
-##Thanks for Reading!
+## Thanks for Reading!
