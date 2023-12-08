@@ -8,3 +8,4 @@
 	* [Configuring Wireguard](https://github.com/barkwoofdog/howtowithdog/wiki/Configuring-Wireguard)
 	* [Wireguard Guide Extras](https://github.com/barkwoofdog/howtowithdog/wiki/Wireguard-Extras)
 * [Protect Your Services with Fail2Ban](https://github.com/barkwoofdog/howtowithdog/wiki/Protect-Ya-Neck-with-Fail2Ban)
+* [Get Real Results with HTOP on MacOS](https://github.com/barkwoofdog/howtowithdog/wiki/Get-Real-Results-with-HTOP-on-MacOS)
