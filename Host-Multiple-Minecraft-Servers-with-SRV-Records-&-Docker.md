@@ -15,10 +15,10 @@ I will just be describing the logic of the solution below. If you want to just d
 
 #### [A Record](https://www.cloudflare.com/learning/dns/dns-records/dns-a-record/)
 One part of the two punch combo here. We have to use an A Record because the SRV record we will be using does not allow C-Names to be referenced in their configuration. In order to do what we need to do, we need an A Record.
-Normally for Subdomains, I would recommend a C-Name record. The greatest difference between an A and a C-Name is:
+Normally for Subdomains I would recommend a C-Name record. The greatest difference between an A and a C-Name is:
 - An A record references an **IP Address**
 - A C-Name references a **DOMAIN**
-If you just wanted a subdomain, A C-Name works perfectly (and if your A record is updated you won't need to change your other A records for subdomains!) But, we're making a unique use of the system so we will do it a unique way
+If you just wanted a subdomain, a C-Name works perfectly (and if your A record is updated you won't need to change your other A records for subdomains!) But, we're making a unique use of the system so we will do it a unique way
 
 #### [SRV Record](https://www.cloudflare.com/learning/dns/dns-records/dns-srv-record/)
 The linchpin of the whole operation. What this allows us to do is specify a port that will be used when a specific record (the above described record) is requested. Essentially, this allows us to say: "Oh, you're looking for minecraft2.dognet.fun? That actually uses Port 25575 instead of 25565. Use 25575 instead here" 
