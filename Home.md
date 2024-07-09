@@ -21,4 +21,8 @@ HTOP is a wonderful tool, but comes out of the [Homebrew](https://brew.sh/) box 
 
 If you host anything on the Internet then the chances are that your host is getting hammered by bots. Now, you could set up SSH key authentication. OR you could do that AND automatically block those nimrods from knocking on your door. In this Guide we will set up Fail2Ban for both SSH and Nextcloud.
 
+## [Host Multiple Minecraft Servers with DNS SRV Records](https://github.com/barkwoofdog/howtowithdog/wiki/Host-Multiple-Minecraft-Servers-with-SRV-Records-&-Docker)
+
+Ever had to host multiple Minecraft servers and don't feel like using the ever-popular [MC Router](https://github.com/itzg/mc-router)? Well now you can do it with just DNS and a little elbow grease!
+
 
