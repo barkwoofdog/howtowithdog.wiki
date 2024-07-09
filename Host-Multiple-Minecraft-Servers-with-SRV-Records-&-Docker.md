@@ -67,7 +67,7 @@ Now that we have the explanation for the solution, let's put all the pieces toge
 
 To start off from absolute Square One, we will need to make an A Record for the root of our domain. Essentially, this just means we are making a record that references exclusively the domain you own.
 
-![[Pasted image 20240709041554.png]]
+![](https://github.com/barkwoofdog/howtowithdog/blob/main/images/a-record.png)
 
 Yeah that's an IP Address and yes, I own it. 
 Getting past that, you will need TWO further A records (assuming we are just hosting two servers. Expand to your needs)
@@ -85,11 +85,11 @@ We now move on to the SRV record. These are a bit more involved in their configu
 
 Here's a good image with a breakdown for what an SRV record looks like as a string, and the different parts of it
 
-![[Pasted image 20240709043703.png]]
+![](https://github.com/barkwoofdog/howtowithdog/blob/main/images/srv-breakdown.png)
 
 And here is what it looks like inside of Cloudflare
 
-![[Pasted image 20240709042701.png]]
+![](https://github.com/barkwoofdog/howtowithdog/blob/main/images/srv-record.png)
 
 Do note, that between all the DNS providers, this seems to look different. While in the box with the `_minecraft._tcp.mcs` string i typed `_minecraft._tcp.mcs.dognet.fun` Cloudflare shortened it to just `mcs` 
 Mileage may vary, but you get the gist. 
