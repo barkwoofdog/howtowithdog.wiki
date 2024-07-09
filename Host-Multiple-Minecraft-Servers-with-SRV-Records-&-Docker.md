@@ -5,7 +5,7 @@ A while ago I had what I thought to be a unique problem that I wanted to solve w
 
 There is of course an already made solution to this, [MC Router](https://github.com/itzg/mc-router) made by the big homie itzg (Dude is an actual superstar, I use his Docker Minecraft Server image!) But I didn't really feel like deploying a contair, and I felt as if there MUST be another solution out there.
 
-In comes thew unique solution to my problem: Using plain old DNS Records to route the traffic to the appropriate container on my Server.
+In comes the unique solution to my problem: Using plain old DNS Records to route the traffic to the appropriate container on my Server.
 
 _____
 # DNS Records We'll Use Explained
