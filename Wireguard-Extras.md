@@ -22,6 +22,12 @@ Along with this are a few changes you need to make to firewalld. Firewalld plays
 
 ## A Few Wireguard Things
 
+### MTU and YOU
+
+My recommended MTU for your Interface is 1280. A fellow on a website I frequent stated he found this to be most effective when traversing both nationwide backbones and cellular networks. I also find this to be true and I will give you an example of how it improved my life.
+
+My original MTU was set to 1500 (AKA default) and my xfer rate was around 12Mb/s which is pretty slow considering the equipment both server hardware and network wise in place. Even my VPS has a beefier CPU to support routing and Wireguards encryption. When I set it to 1280, this increased to an average of 110Mb/s. You can try 1280 or there is an awesome tool [here](https://gist.github.com/nitred/f16850ca48c48c79bf422e90ee5b9d95) that can help automate that process.
+
 ### Denying Access to Services
 
 If you use [the script](https://github.com/barkwoofdog/howtowithdog/blob/main/wireguardISPfiles/wgconfigurator.sh) then you are forwarding all ports EXCEPT for SSH. If you are running services like NGINX Proxy Manager, Portainer, Rancher, or some other Administrative Service, then you probably don't want them accessible to the whole world. It is best practice to have these services only accessible while you are connected to the VPN. In order to deny access, we need to make these changes. 
